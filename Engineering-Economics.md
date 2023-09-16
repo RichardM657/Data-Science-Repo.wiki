@@ -33,3 +33,18 @@ There are six basic compound interest formulas commonly neded to apply engineeri
 * **n:** The number of interest compounding periods in the project evaluation life
 * **i:** The period compound interest rate. Depending on the situation, i may refer to either the cost of borrowed money, the rate of return on invested capital, or the minimum rate of return in which cas thi value will be designated as i*.
 
+Relation between **P**, **F** and **A**:
+
+Calculated:
+
+**Single Payment Compound Amount Factor:** F = P * F/Pi,n _with_ F/Pi,n = (1+i)^n
+
+**Uniform Series of Compound Amount Factor:** F = A * F/Ai,n _with_ F/Ai,n = [(1+i)^n - 1]/i
+
+**Single Payment Present Worth Factor:**  P = F * P/Fi,n _with_ P/Fi,n = [1/(1+i)^n]
+
+**Uniform Series Present Worth Factor:** P = A * P/Ai,n _with_ P/Ai,n = [(1++i)^n]/[i(1+i)^n]
+
+**Sinking Fund Deposit Factor:** A = F * A/Fi,n _with_ A/Fi,n = i/[(1+i)^n-1]  also note that: A/Fi,n = 1/(F/Ai,n)
+
+**Capital Recovery Facotor:**  A = P * A/Pi,n _with_ A/Pi,n = [i*(1+i)^n]/[(1+i)^n-1]
