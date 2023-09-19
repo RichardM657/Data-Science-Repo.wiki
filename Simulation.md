@@ -81,4 +81,17 @@ service node
 ## 2.1 Lehmer Random Number Generation
 ## 2.2 Monte Carlo Simulation
 
+There are two approaches to probability, one approach is experimental (**empirical**), the otehr is theoretical (**axiomatic**):
+
+With Empirical Probability, we perform an experiment many
+times n and count the number of occurrences na of an event
+A
+The relative frequency of occurrence of event A is na/n
+The frequency theory of probability asserts that the relative
+frequency converges as Pr(A) = lim n → ∞ (n_a/n)
+
+
+
+
+
 # 3. Discreter-Event Simulation
