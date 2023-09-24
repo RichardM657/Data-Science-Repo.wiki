@@ -2,9 +2,10 @@
 
 ## 1.1 Introduction
 **Model**: conceptual framework describing a system
-**Simulate**: perform experiments using computer implementation of the model
-**Analyze**: draw conclusions from output
 
+**Simulate**: perform experiments using computer implementation of the model
+
+**Analyze**: draw conclusions from output
 
 **Deterministic and Stochastic:**
 
