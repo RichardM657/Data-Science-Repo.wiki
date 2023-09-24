@@ -25,17 +25,17 @@ Stochastic models can explicitly take uncertainties into account. Deterministic 
 
 ### 1.1.2 Algorithm for Simulation-Models:
 
-(1) Define analysis goals and objectives for the identified system.
+(1) Define analysis **goals and objectives** for the identified system.
 
-(2) Create a comprehensive conceptual model of the system, considering state variables and dynamics.
+(2) Create a comprehensive **conceptual** model of the system, considering state variables and dynamics.
 
-(3) Transform the conceptual model into a specification model, using data or stochastic models if needed.
+(3) Transform the conceptual model into a **specification** model, using data or stochastic models if needed.
 
-(4) Develop a computational model as a computer program, choosing between general-purpose and simulation languages.
+(4) Develop a **computational** model as a computer program, choosing between general-purpose and simulation languages.
 
-(5) Verify the correctness of the computational model compared to the specification model.
+(5) **Verify** the correctness of the computational model compared to the specification model.
 
-(6) Validate the computational model by comparing it to the real system, using techniques like comparing output with an expert's evaluation or interactive computer graphics.
+(6) **Validate** the computational model by comparing it to the real system, using techniques like comparing output with an expert's evaluation or interactive computer graphics.
 
 
 ## 1.2 Single Server Queue
